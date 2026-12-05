@@ -1,16 +1,39 @@
-## Hi there 👋
+# Salut, moi c’est Maxime 👋
 
-<!--
-**maxdrk/maxdrk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+J’aime développer des outils et automatiser leur déploiement.
+Je m’intéresse surtout à l’infrastructure, aux réseaux et aux environnements conteneurisés.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies que j’aime utiliser
+
+### Programmation
+![nodejs](https://www.readmecodegen.com/api/social-icon?name=nodejs&link=)
+![python](https://www.readmecodegen.com/api/social-icon?name=python&link=)
+
+
+#### Automatisation
+![ansible](https://www.readmecodegen.com/api/social-icon?name=ansible&link=)
+![terraform](https://www.readmecodegen.com/api/social-icon?name=terraform&link=) <br>
+[Projet automatisation](https://github.com/maxdrk/projet-automatisation-devops)
+
+### Réseaux
+![cisco](https://www.readmecodegen.com/api/social-icon?name=cisco&link=)
+
+### Système
+![Linux](https://www.readmecodegen.com/api/social-icon?name=Linux&link=)
+![windows](https://www.readmecodegen.com/api/social-icon?name=windows&link=)
+
+### Base de données
+![mariadb](https://www.readmecodegen.com/api/social-icon?name=mariadb&link=)
+![mysql](https://www.readmecodegen.com/api/social-icon?name=mysql&link=)
+![mongodb](https://www.readmecodegen.com/api/social-icon?name=mongodb&link=)
+
+## Cloud
+![aws](https://www.readmecodegen.com/api/social-icon?name=aws&link=)
+
+## Activité GitHub
+
+
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=maxdrk)](https://github.com/stats-organization/github-stats-extended)
+
+
